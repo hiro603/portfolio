@@ -1121,6 +1121,7 @@ page > top > about
   font-style: italic;
   font-weight: var(--fw-medium);
   color: var(--color-accent-muted);
+  margin-inline-end: 0.12em;
 }
 
 .p-about__text {
