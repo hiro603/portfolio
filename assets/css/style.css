@@ -1118,10 +1118,9 @@ page > top > about
   margin: 0.75rem 0 1.25rem;
 }
 .p-about__title em {
-  font-style: italic;
+  font-style: normal;
   font-weight: var(--fw-medium);
   color: var(--color-accent-muted);
-  margin-inline-end: 0.25em;
 }
 
 .p-about__text {
