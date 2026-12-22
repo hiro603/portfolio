@@ -1123,6 +1123,10 @@ page > top > about
   color: var(--color-accent-muted);
 }
 
+.p-about__title-hang {
+  margin-inline-start: -0.5em;
+}
+
 .p-about__text {
   line-height: var(--lh-base);
   color: rgba(247, 245, 240, 0.78);
