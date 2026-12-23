@@ -10,7 +10,7 @@ export const initializeHeaderBackgroundToggle = () => {
 
     ScrollTrigger.create({
         trigger: triggerElement,
-        start: 'bottom top',
+        start: triggerElement.dataset.headerStart || 'bottom top',
         onEnter: () => headerElement.classList.add(headerActiveClass),
         onLeaveBack: () => headerElement.classList.remove(headerActiveClass),
     });

@@ -99,7 +99,7 @@
             rel="stylesheet"
         />
         <!-- css -->
-        <link rel="stylesheet" href="assets/css/style.css?v=2026122204" />
+        <link rel="stylesheet" href="assets/css/style.css?v=2026122219" />
 
         <!-- js -->
         <script src="assets/js/vendor/gsap.min.js" defer></script>
@@ -110,7 +110,7 @@
         <meta name="robots" content="noindex" />
     </head>
     <body>
-        <header class="l-header js-header" id="top">
+        <header class="l-header l-header--on-light js-header" id="top">
             <div class="l-header__inner">
                 <a href="#top" class="c-site-logo">
                     <span class="c-site-logo__main"
@@ -180,20 +180,160 @@
             </div>
         </header>
         <main>
-            <section class="p-hero js-header-trigger">
+            <section
+                class="p-hero p-hero--light js-header-trigger"
+                data-header-start="top+=1 top"
+            >
                 <div class="l-container p-hero__inner">
-                    <p class="p-hero__eyebrow">Web Designer &amp; Developer</p>
-                    <h1 class="p-hero__title">
-                        <span class="u-line">Clear ideas,</span
-                        ><span class="u-line"><em>careful</em> craft.</span>
-                    </h1>
-                    <div class="p-hero__foot">
-                        <p class="p-hero__lead">
-                            考えを整理して、伝わる形にする。<br />デザインから実装まで、最後まで一人で向き合います。
+                    <div class="p-hero__body">
+                        <p class="p-hero__eyebrow">Web Designer &amp; Developer</p>
+                        <h1 class="p-hero__title">
+                            <span class="u-line">Clear ideas,</span
+                            ><span class="u-line"><em>careful</em> craft.</span>
+                        </h1>
+                        <div class="p-hero__foot">
+                            <p class="p-hero__lead">
+                                考えを整理して、伝わる形にする。<br />デザインから実装まで、<br />最後まで一人で向き合います。
+                            </p>
+                            <a href="#works" class="p-hero__scroll"
+                                >Scroll <span>↓</span> Works</a
+                            >
+                        </div>
+                    </div>
+                    <div class="p-hero__visual" aria-hidden="true">
+                        <div class="p-hero__slides js-hero-slides">
+                            <a
+                                class="p-hero__slide js-hero-slide is-active"
+                                href="works/dental/index.html"
+                                tabindex="-1"
+                                data-title="小春台歯科医院"
+                                data-cat="Clinic · WordPress"
+                            >
+                                <img
+                                    src="assets/img/works/dental.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/sumika/index.html"
+                                tabindex="-1"
+                                data-title="SUMIKA"
+                                data-cat="Real Estate"
+                            >
+                                <img
+                                    src="assets/img/works/sumika.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/towa/index.html"
+                                tabindex="-1"
+                                data-title="東和精密テック"
+                                data-cat="Corporate Site"
+                            >
+                                <img
+                                    src="assets/img/works/towa.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/hair-salon/index.html"
+                                tabindex="-1"
+                                data-title="LUNE"
+                                data-cat="Hair Salon"
+                            >
+                                <img
+                                    src="assets/img/works/hair-salon.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/coffee/index.html"
+                                tabindex="-1"
+                                data-title="Cafe Mocha"
+                                data-cat="Cafe Site"
+                            >
+                                <img
+                                    src="assets/img/works/coffee.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/devco/index.html"
+                                tabindex="-1"
+                                data-title="DEVCO"
+                                data-cat="Recruit"
+                            >
+                                <img
+                                    src="assets/img/works/devco.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/handmade-ec/index.html"
+                                tabindex="-1"
+                                data-title="LIGNE"
+                                data-cat="E-Commerce"
+                            >
+                                <img
+                                    src="assets/img/works/handmade-ec.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                            <a
+                                class="p-hero__slide js-hero-slide"
+                                href="works/photographer/index.html"
+                                tabindex="-1"
+                                data-title="Sou Akiyama"
+                                data-cat="Portfolio · WebGL"
+                            >
+                                <img
+                                    src="assets/img/works/photographer.webp"
+                                    alt=""
+                                    width="1280"
+                                    height="720"
+                                    decoding="async"
+                                    fetchpriority="low"
+                                />
+                            </a>
+                        </div>
+                        <p class="p-hero__slide-caption">
+                            <span class="p-hero__slide-title js-hero-slide-title">小春台歯科医院</span>
+                            <span class="p-hero__slide-cat js-hero-slide-cat">Clinic · WordPress</span>
                         </p>
-                        <a href="#works" class="p-hero__scroll"
-                            >Scroll <span>↓</span> Works</a
-                        >
                     </div>
                 </div>
             </section>
@@ -493,9 +633,10 @@
                             <p class="p-skill__col-label">Design</p>
                             <h3 class="p-skill__col-title">デザイン</h3>
                             <ul class="p-skill__items">
-                                <li>情報設計・ワイヤーフレーム</li>
-                                <li>UIデザイン / Figma</li>
-                                <li>配色・タイポグラフィ</li>
+                                <li>構成・ワイヤーフレーム作成</li>
+                                <li>既存デザインに合わせたページ追加</li>
+                                <li>Figma でのデザイン作成・データの読み取り</li>
+                                <li>実装しながらの余白・配色・文字の調整</li>
                             </ul>
                         </div>
                         <div class="p-skill__col js-reveal">
@@ -503,8 +644,10 @@
                             <h3 class="p-skill__col-title">実装</h3>
                             <ul class="p-skill__items">
                                 <li>HTML / CSS(SCSS) / JavaScript</li>
-                                <li>レスポンシブ・パフォーマンス</li>
-                                <li>GSAPによる演出</li>
+                                <li>レスポンシブ対応</li>
+                                <li>WordPress（オリジナルテーマ化）</li>
+                                <li>jQuery / Bootstrap の既存サイトの修正</li>
+                                <li>GSAP による演出</li>
                             </ul>
                         </div>
                     </div>

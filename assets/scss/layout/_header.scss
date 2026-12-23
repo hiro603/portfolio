@@ -22,6 +22,10 @@ layout > header
   }
 }
 
+.l-header--on-light {
+  color: var(--color-text-base);
+}
+
 .l-header__inner {
   display: flex;
   align-items: center;
