@@ -1389,7 +1389,7 @@ page > top > flow
   display: grid;
   gap: 1rem;
 }
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 1024px) {
   .p-flow__steps {
     grid-template-columns: repeat(5, 1fr);
   }
@@ -1412,7 +1412,13 @@ page > top > flow
 }
 
 .p-flow__name {
+  font-weight: var(--fw-bold);
+}
+
+.p-flow__text {
   font-size: var(--fs-small);
+  line-height: var(--lh-base);
+  color: var(--color-text-muted);
 }
 
 /*!
