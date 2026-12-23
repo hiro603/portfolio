@@ -119,11 +119,13 @@ layout > header
 }
 
 .l-header__link {
-  transition: opacity 0.25s ease;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease;
 
   @media (any-hover: hover) {
     &:hover {
-      opacity: 0.6;
+      color: var(--color-highlight);
     }
   }
 
@@ -133,6 +135,13 @@ layout > header
       color: var(--color-on-accent);
       padding: 0.6rem 1.1rem;
       border-radius: 999px;
+
+      @media (any-hover: hover) {
+        &:hover {
+          background-color: var(--color-accent-hover);
+          color: var(--color-on-accent);
+        }
+      }
     }
   }
 }

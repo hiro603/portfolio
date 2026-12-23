@@ -83,19 +83,41 @@ page > top > hero
 }
 
 .p-hero__visual {
+  --hero-frame-offset: 0.75rem;
+
+  position: relative;
   display: grid;
   gap: 1rem;
   margin-top: 2.5rem;
 
+  &::before {
+    content: "";
+    position: absolute;
+    top: var(--hero-frame-offset);
+    left: var(--hero-frame-offset);
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 1.5px solid var(--color-highlight);
+    border-radius: var(--radius-lg);
+  }
+
   @include f.mq(lg) {
     --hero-bleed: calc((max(0px, (100vw - 75rem) / 2) + var(--gutter-lg)) * -1);
+    --hero-frame-offset: 1.25rem;
     gap: 1.5rem;
     margin-top: 0;
+
+    &::before {
+      left: calc(var(--hero-frame-offset) * -1);
+      width: calc(100% - var(--hero-bleed));
+      border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+    }
   }
 }
 
 .p-hero__slides {
   position: relative;
+  z-index: 1;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: var(--radius-lg);
@@ -144,7 +166,7 @@ page > top > hero
 }
 
 .p-hero--light {
-  background-color: var(--color-bg-subtle);
+  background-color: var(--color-bg-base);
   color: var(--color-text-base);
 
   .p-hero__eyebrow,
@@ -154,7 +176,7 @@ page > top > hero
   }
 
   .p-hero__title em {
-    color: var(--color-accent);
+    color: var(--color-highlight);
   }
 
   .p-hero__lead {
