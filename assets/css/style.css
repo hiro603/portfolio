@@ -327,6 +327,10 @@ utility > utility
   margin-top: 1.2em;
 }
 
+.u-phrase {
+  display: inline-block;
+}
+
 /* 非表示 */
 .u-visually-hidden {
   position: absolute !important;
@@ -1459,6 +1463,26 @@ page > top > contact
   line-height: var(--lh-base);
   opacity: 0.85;
   margin-bottom: 2rem;
+}
+
+.p-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+
+.p-contact__estimate {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  opacity: 0.85;
+  transition: opacity 0.25s ease;
+}
+@media (any-hover: hover) {
+  .p-contact__estimate:hover {
+    opacity: 1;
+  }
 }
 
 .p-contact__sns {

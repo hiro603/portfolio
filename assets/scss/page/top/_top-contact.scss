@@ -41,6 +41,27 @@ page > top > contact
   margin-bottom: 2rem;
 }
 
+.p-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+
+.p-contact__estimate {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  opacity: 0.85;
+  transition: opacity 0.25s ease;
+
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: 1;
+    }
+  }
+}
+
 .p-contact__sns {
   display: flex;
   justify-content: center;
