@@ -5,8 +5,9 @@ layout > footer
 ------------------------------
 */
 .l-footer {
-  background-color: var(--color-bg-ink);
-  color: var(--color-text-invert);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg-base);
+  color: var(--color-text-base);
 }
 
 .l-footer__inner {
@@ -28,7 +29,7 @@ layout > footer
   font-size: 1.25rem;
 
   span {
-    color: var(--color-accent-muted);
+    color: var(--color-highlight);
   }
 }
 
@@ -39,20 +40,20 @@ layout > footer
   font-family: var(--font-display);
   font-size: var(--fs-small);
   letter-spacing: 0.06em;
+}
 
-  a {
-    opacity: 0.7;
-    transition: opacity 0.25s ease;
-  }
+.l-footer__link {
+  color: var(--color-text-muted);
+  transition: color 0.25s ease;
 
   @media (any-hover: hover) {
-    a:hover {
-      opacity: 1;
+    &:hover {
+      color: var(--color-highlight);
     }
   }
 }
 
 .l-footer__copy {
   font-size: 0.75rem;
-  opacity: 0.5;
+  color: var(--color-text-muted);
 }

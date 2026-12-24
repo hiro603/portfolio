@@ -23,7 +23,9 @@
   --color-green-600: #3a5a40; // hover・やや明るい
   --color-green-300: #8aa595; // muted・補助線/暗背景上のアクセント文字
 
-  --color-terracotta-600: #b5562f; // 差し色・紙地上で4.1:1以上
+  --color-terracotta-600: #b0522c; // 差し色・紙地上で4.5:1以上
+  --color-sage-100: #e3eae4; // 淡いセージの面
+  --color-teal-600: #3d6b66; // 青緑の面・紙地の文字で5.5:1
 
   // -------------------------------------------
   // semantic（役割名・こちらを使う）
@@ -37,7 +39,9 @@
   --color-bg-base: var(--color-paper); // ページ全体
   --color-bg-surface: var(--color-white); // カード・面
   --color-bg-subtle: var(--color-paper-100); // セクション区切り
-  --color-bg-ink: var(--color-ink); // Hero/About/Footer の暗面
+  --color-bg-ink: var(--color-ink); // 下層 KV の暗面
+  --color-bg-soft: var(--color-sage-100); // About
+  --color-bg-feature: var(--color-teal-600); // Contact
 
   // アクセント
   --color-accent: var(--color-green-700);
