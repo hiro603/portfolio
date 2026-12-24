@@ -10,8 +10,10 @@ page > privacy
 
 .p-privacy__inner {
   padding-block: 7rem var(--space-xl);
-  max-width: var(--content-width-md);
-  margin-inline: auto;
+
+  > * {
+    max-width: var(--content-width-md);
+  }
 
   @include f.mq() {
     padding-block: 9rem var(--space-xl);

@@ -14,7 +14,7 @@ component > work-card
   border-radius: var(--radius-md, 8px);
   overflow: hidden;
   background-color: var(--color-bg-surface);
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   transition:
     transform 0.35s ease,
     box-shadow 0.35s ease;
@@ -29,7 +29,11 @@ component > work-card
 @media (any-hover: hover) {
   .c-work-card:hover .c-work-card__shot {
     transform: translateY(-6px);
-    box-shadow: 0 18px 40px rgba(23, 18, 14, 0.12);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .c-work-card:hover .c-work-card__more {
+    color: var(--color-highlight);
   }
 }
 
@@ -61,7 +65,7 @@ component > work-card
   }
 
   .c-work-card__shot {
-    aspect-ratio: 16 / 11;
+    aspect-ratio: 16 / 9;
   }
 
   .c-work-card__title {
@@ -77,7 +81,7 @@ component > work-card
   line-height: var(--lh-base);
   color: var(--color-text-muted);
   margin: 0.75rem 0 1rem;
-  max-width: 34ch;
+  max-width: 24em;
 }
 
 .c-work-card__more {
@@ -85,4 +89,5 @@ component > work-card
   font-family: var(--font-display);
   font-weight: var(--fw-medium);
   color: var(--color-accent);
+  transition: color 0.25s ease;
 }

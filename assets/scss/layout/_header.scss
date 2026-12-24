@@ -9,7 +9,7 @@ layout > header
   inset: 0 0 auto;
   z-index: var(--z-header);
   background-color: transparent;
-  color: var(--color-text-invert);
+  color: var(--color-text-base);
   transition:
     background-color 0.3s ease,
     box-shadow 0.3s ease,
@@ -20,10 +20,6 @@ layout > header
     color: var(--color-text-base);
     box-shadow: 0 1px 0 var(--color-border);
   }
-}
-
-.l-header--on-light {
-  color: var(--color-text-base);
 }
 
 .l-header__inner {
@@ -65,12 +61,8 @@ layout > header
   margin: 0;
   padding: 0;
   border: none;
-  background-color: var(--color-bg-ink);
-  color: var(--color-text-invert);
-
-  &::backdrop {
-    background-color: rgba(0, 0, 0, 0.5);
-  }
+  background-color: var(--color-bg-base);
+  color: var(--color-text-base);
 
   @include f.mq() {
     // PC: dialog をそのままインライン表示

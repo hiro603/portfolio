@@ -10,12 +10,13 @@ page > detail > section
 
 .p-detail-body__inner {
   padding-block: var(--space-xl);
-  padding-inline: var(--gutter-sm);
-  max-width: var(--content-width-md);
-  margin-inline: auto;
 
-  @include f.mq() {
-    padding-inline: var(--gutter-lg);
+  > * {
+    max-width: var(--content-width-md);
+  }
+
+  > .c-notice {
+    margin-top: 2rem;
   }
 }
 
@@ -54,6 +55,13 @@ page > detail > section
     color: var(--color-accent);
     text-decoration: underline;
     text-underline-offset: 0.2em;
+    transition: color 0.25s ease;
+
+    @media (any-hover: hover) {
+      &:hover {
+        color: var(--color-highlight);
+      }
+    }
   }
 }
 

@@ -75,4 +75,11 @@ page > top > works
   grid-area: view;
   color: var(--color-accent);
   font-size: var(--fs-small);
+  transition: color 0.25s ease;
+
+  @media (any-hover: hover) {
+    .p-works__row-link:hover & {
+      color: var(--color-highlight);
+    }
+  }
 }

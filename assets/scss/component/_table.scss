@@ -11,18 +11,38 @@
 
 .c-table th,
 .c-table td {
+  display: block;
   padding: 0.9rem 0.5rem;
-  border-bottom: 1px solid var(--color-border);
   text-align: left;
   line-height: var(--lh-base);
   vertical-align: top;
+
+  @include f.mq() {
+    display: table-cell;
+    border-bottom: 1px solid var(--color-border);
+  }
 }
 
 .c-table th {
-  width: 32%;
+  padding-bottom: 0;
   font-family: var(--font-display);
   font-weight: var(--fw-medium);
   letter-spacing: 0.04em;
   color: var(--color-text-muted);
-  white-space: nowrap;
+
+  @include f.mq() {
+    width: 32%;
+    padding-bottom: 0.9rem;
+    white-space: nowrap;
+  }
+}
+
+.c-table td {
+  padding-top: 0.25rem;
+  border-bottom: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+
+  @include f.mq() {
+    padding-top: 0.9rem;
+  }
 }

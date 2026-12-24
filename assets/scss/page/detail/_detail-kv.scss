@@ -38,7 +38,7 @@ page > detail > kv
 .p-detail-kv__lead {
   line-height: var(--lh-base);
   color: var(--color-text-muted);
-  max-width: 46ch;
+  max-width: 34em;
 }
 
 .p-detail-kv__tags {
@@ -55,7 +55,7 @@ page > detail > kv
   overflow: hidden;
   background-color: var(--color-bg-subtle);
   aspect-ratio: 16 / 9;
-  box-shadow: 0 12px 32px rgba(23, 18, 14, 0.16);
+  box-shadow: var(--shadow-card);
   outline: 1px solid var(--color-border);
   outline-offset: -1px;
 

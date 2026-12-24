@@ -5,8 +5,8 @@ page > top > hero
 ------------------------------
 */
 .p-hero {
-  background-color: var(--color-bg-ink);
-  color: var(--color-text-invert);
+  background-color: var(--color-bg-base);
+  color: var(--color-text-base);
   min-height: 100svh;
   overflow-x: clip;
   display: flex;
@@ -30,7 +30,7 @@ page > top > hero
   font-weight: var(--fw-medium);
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: var(--color-accent-muted);
+  color: var(--color-accent);
 }
 
 .p-hero__title {
@@ -44,7 +44,7 @@ page > top > hero
   em {
     font-style: italic;
     font-weight: var(--fw-medium);
-    color: var(--color-accent-muted);
+    color: var(--color-highlight);
   }
 }
 
@@ -60,8 +60,8 @@ page > top > hero
 .p-hero__lead {
   font-size: var(--fs-body);
   line-height: var(--lh-base);
-  color: rgba(247, 245, 240, 0.78);
-  max-width: 32ch;
+  color: var(--color-text-muted);
+  max-width: 20em;
 }
 
 .p-hero__scroll {
@@ -70,7 +70,7 @@ page > top > hero
   font-size: var(--fs-small);
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-accent-muted);
+  color: var(--color-accent);
   white-space: nowrap;
 
   @include f.mq(lg) {
@@ -109,7 +109,8 @@ page > top > hero
 
     &::before {
       left: calc(var(--hero-frame-offset) * -1);
-      width: calc(100% - var(--hero-bleed));
+      width: calc(100% - var(--hero-bleed) + var(--hero-frame-offset));
+      border-right: 0;
       border-radius: var(--radius-lg) 0 0 var(--radius-lg);
     }
   }
@@ -121,7 +122,9 @@ page > top > hero
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: var(--radius-lg);
-  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+  box-shadow: var(--shadow-card);
+  outline: 1px solid var(--color-border);
+  outline-offset: -1px;
 
   @include f.mq(lg) {
     margin-inline-end: var(--hero-bleed);
@@ -162,30 +165,5 @@ page > top > hero
   font-size: var(--fs-small);
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-accent-muted);
-}
-
-.p-hero--light {
-  background-color: var(--color-bg-base);
-  color: var(--color-text-base);
-
-  .p-hero__eyebrow,
-  .p-hero__scroll,
-  .p-hero__slide-cat {
-    color: var(--color-accent);
-  }
-
-  .p-hero__title em {
-    color: var(--color-highlight);
-  }
-
-  .p-hero__lead {
-    color: var(--color-text-muted);
-  }
-
-  .p-hero__slides {
-    box-shadow: 0 12px 32px rgba(23, 18, 14, 0.16);
-    outline: 1px solid var(--color-border);
-    outline-offset: -1px;
-  }
+  color: var(--color-accent);
 }

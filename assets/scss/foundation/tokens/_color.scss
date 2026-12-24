@@ -11,19 +11,18 @@
   // -------------------------------------------
   --color-white: #fff;
   --color-paper: #f7f5f0; // 暖色ニュートラルの紙地
-  --color-paper-100: #efece4; // 紙地のひとつ濃い面
-  --color-ink: #17120e; // 墨色（暗背景・濃い文字）
+  --color-paper-100: #e8e4d9; // 紙地のひとつ濃い面
+  --color-ink: #17120e; // 墨色（文字）
 
-  --color-gray-400: #9a958c;
   --color-gray-600: #6b655c; // 紙地上のミュート文字
 
-  // Forest Green（アクセント・3段階）
+  // Forest Green（アクセント・2段階）
   --color-green-700: #2f4a3a; // base
   --color-green-600: #3a5a40; // hover・やや明るい
-  --color-green-300: #8aa595; // muted・補助線/暗背景上のアクセント文字
 
   --color-terracotta-600: #b0522c; // 差し色・紙地上で4.5:1以上
   --color-sage-100: #e3eae4; // 淡いセージの面
+  --color-red-600: #b3403a; // 入力エラー
   --color-teal-600: #3d6b66; // 青緑の面・紙地の文字で5.5:1
 
   // -------------------------------------------
@@ -32,22 +31,21 @@
   // テキスト
   --color-text-base: var(--color-ink);
   --color-text-muted: var(--color-gray-600);
-  --color-text-invert: var(--color-paper); // 暗背景上の文字
 
   // 背景
   --color-bg-base: var(--color-paper); // ページ全体
   --color-bg-surface: var(--color-white); // カード・面
   --color-bg-subtle: var(--color-paper-100); // セクション区切り
-  --color-bg-ink: var(--color-ink); // 下層 KV の暗面
   --color-bg-soft: var(--color-sage-100); // About
   --color-bg-feature: var(--color-teal-600); // Contact
 
   // アクセント
   --color-accent: var(--color-green-700);
   --color-accent-hover: var(--color-green-600);
-  --color-accent-muted: var(--color-green-300);
   --color-on-accent: var(--color-paper); // 緑面上の文字
   --color-highlight: var(--color-terracotta-600); // 小面積の差し色
+  --color-danger: var(--color-red-600);
+  --color-bg-on-accent: var(--color-paper); // 色面の上に置くボタン
 
   // ボーダー
   --color-border: rgba(23, 18, 14, 0.1); // 紙地上の罫

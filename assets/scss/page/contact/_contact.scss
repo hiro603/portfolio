@@ -10,8 +10,10 @@ page > contact
 
 .p-contact-page__inner {
   padding-block: 7rem var(--space-xl);
-  max-width: var(--content-width-md);
-  margin-inline: auto;
+
+  > * {
+    max-width: var(--content-width-md);
+  }
 
   @include f.mq() {
     padding-block: 9rem var(--space-xl);
@@ -39,7 +41,7 @@ page > contact
   line-height: var(--lh-base);
   color: var(--color-text-muted);
   margin-bottom: 2.5rem;
-  max-width: 52ch;
+  max-width: 34em;
 }
 
 .p-contact-page__alt {
@@ -51,6 +53,13 @@ page > contact
 
   a {
     color: var(--color-accent);
+    transition: color 0.25s ease;
+
+    @media (any-hover: hover) {
+      &:hover {
+        color: var(--color-highlight);
+      }
+    }
   }
 }
 
@@ -108,6 +117,6 @@ page > contact
 .p-thanks__text {
   line-height: var(--lh-base);
   color: var(--color-text-muted);
-  max-width: 44ch;
+  max-width: 30em;
   margin: 0 auto 2.5rem;
 }

@@ -1,5 +1,3 @@
-@use "../foundation" as f;
-
 /*!
 component > button
 ------------------------------
@@ -42,6 +40,6 @@ component > button
 
 // 緑面の上に置く反転ボタン（紙地ボタン＋緑文字）
 .c-button--on-accent {
-  background-color: var(--color-paper);
+  background-color: var(--color-bg-on-accent);
   color: var(--color-accent);
 }

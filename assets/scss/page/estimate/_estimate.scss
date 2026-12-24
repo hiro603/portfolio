@@ -10,8 +10,6 @@ page > estimate
 
 .p-estimate__inner {
   padding-block: 7rem var(--space-xl);
-  max-width: var(--content-width-lg);
-  margin-inline: auto;
 
   @include f.mq() {
     padding-block: 9rem var(--space-xl);
@@ -39,7 +37,7 @@ page > estimate
   line-height: var(--lh-base);
   color: var(--color-text-muted);
   margin-bottom: 2.5rem;
-  max-width: 52ch;
+  max-width: 34em;
 }
 
 .p-estimate__noscript {

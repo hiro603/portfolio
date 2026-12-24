@@ -1,5 +1,3 @@
-@use "../../foundation" as f;
-
 /*!
 page > top > contact
 ------------------------------
@@ -7,6 +5,10 @@ page > top > contact
 .p-contact {
   background-color: var(--color-bg-feature);
   color: var(--color-on-accent);
+
+  :focus-visible {
+    outline-color: var(--color-on-accent);
+  }
 }
 
 .p-contact__inner {
