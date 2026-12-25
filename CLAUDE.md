@@ -9,7 +9,7 @@ hiro の個人ポートフォリオ。本番 https://webhiro.com（Xserver / FTP
 
 ## ビルド
 
-package.json なし。`sass assets/scss/style.scss assets/css/style.css --no-source-map`（SCSS 変更時は main で先にビルド）。
+本番の CSS は展開形式で `sass assets/scss/style.scss assets/css/style.css --no-source-map`（`npm run sass:build` は圧縮形式になるので使わない）。開発は `npm run dev`、lint は `npm run lint:js` / `lint:css` / `lint:html`、テストは `node --test tests/*.test.mjs`。
 
 ## デザイン
 
@@ -20,5 +20,5 @@ Fraunces × Shippori Mincho、FLOCSS×BEM＋2層トークン、抑制的GSAP（r
 
 ## 禁則
 
-- 全5案件は仮想案件として誠実表記（成果の断定・架空の顧客の声を書かない）
+- 受注した案件は無い。実績は架空の案件（`~/dev/mock-clients` 由来）と自作アプリ（Frontsign・食事日記・釣果ノート）。架空の案件は架空と誠実表記（成果の断定・架空の顧客の声を書かない）
 - 顔写真は載せない（About は画像なし・文字だけ）
