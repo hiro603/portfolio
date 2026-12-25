@@ -1,4 +1,4 @@
-# portfolio2
+# portfolio
 
 hiro の個人ポートフォリオ。本番 https://webhiro.com（Xserver / FTP 手動アップ）。名刺がわり運用のため全ページ noindex 維持（意図的・外さない）。
 
